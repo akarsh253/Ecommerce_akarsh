@@ -17,7 +17,7 @@ export const protect = async (req, res, next) => {
     req.userId = user._id;
     next();
   } catch {
-    res.status(401).json({ message: "Session expired, please log in again" });
+    res.status(401).json({ message: "Session corrupted,please login again." });
   }
 };
 
